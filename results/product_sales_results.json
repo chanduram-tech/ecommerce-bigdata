@@ -1,0 +1,74 @@
+[
+  {
+    "product": "Laptop",
+    "sales": 107545700.67
+  },
+  {
+    "product": "Smartphone",
+    "sales": 64569652.05
+  },
+  {
+    "product": "Study Table",
+    "sales": 21673398.53
+  },
+  {
+    "product": "Office Chair",
+    "sales": 19503707.33
+  },
+  {
+    "product": "Smart Watch",
+    "sales": 15870425.58
+  },
+  {
+    "product": "Air Fryer",
+    "sales": 13554209.68
+  },
+  {
+    "product": "Headphones",
+    "sales": 10834895.48
+  },
+  {
+    "product": "Coffee Maker",
+    "sales": 9719251.8
+  },
+  {
+    "product": "Mixer Grinder",
+    "sales": 9216197.09
+  },
+  {
+    "product": "Shoes",
+    "sales": 6551053.11
+  },
+  {
+    "product": "Keyboard",
+    "sales": 5381449.83
+  },
+  {
+    "product": "Backpack",
+    "sales": 3455510.39
+  },
+  {
+    "product": "Mouse",
+    "sales": 3403577.78
+  },
+  {
+    "product": "Jeans",
+    "sales": 3346624.12
+  },
+  {
+    "product": "Table Lamp",
+    "sales": 2858165.37
+  },
+  {
+    "product": "Bedsheet",
+    "sales": 2786355.13
+  },
+  {
+    "product": "T-Shirt",
+    "sales": 1954520.77
+  },
+  {
+    "product": "Water Bottle",
+    "sales": 1368670.81
+  }
+]
